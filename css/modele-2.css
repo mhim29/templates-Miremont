@@ -1,0 +1,580 @@
+/* ==========================================================================
+   MODÈLE 2 : SALON DIPLOMATIQUE — SPLIT-SCREEN ARCHITECTURAL & ONGLETS
+   ========================================================================== */
+
+/* Hero Split-Screen 50/50 */
+.m2-hero {
+  display: grid;
+  grid-template-columns: 1fr;
+  background-color: var(--miremont-blue-night);
+  color: var(--miremont-cream);
+  border-bottom: 1px solid var(--border-on-navy);
+}
+
+@media (min-width: 1024px) {
+  .m2-hero {
+    grid-template-columns: 1fr 1fr;
+    min-height: 640px;
+  }
+}
+
+.m2-hero-left {
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: var(--space-8) var(--space-3);
+  overflow: hidden;
+}
+
+@media (min-width: 768px) {
+  .m2-hero-left {
+    padding: var(--space-8) var(--space-6);
+  }
+}
+
+@media (min-width: 1024px) {
+  .m2-hero-left {
+    padding: var(--space-8) var(--space-8) var(--space-8) max(var(--space-8), calc((100vw - var(--container-max-width)) / 2 + var(--space-8)));
+  }
+}
+
+/* Canvas WebGL discret en arrière-plan (méridiens dorés inspirés du sceau v4.5) */
+.m2-webgl-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  opacity: 0.32;
+  z-index: 0;
+}
+
+.m2-hero-copy {
+  position: relative;
+  z-index: 2;
+  max-width: 540px;
+}
+
+.m2-hero-title {
+  margin-top: var(--space-2);
+}
+
+.m2-hero-lead {
+  margin-top: var(--space-3);
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: rgba(245, 240, 230, 0.88);
+}
+
+.m2-hero-actions {
+  margin-top: var(--space-4);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.m2-hero-footnote {
+  margin-top: var(--space-6);
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--border-on-navy-subtle);
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: 0.85rem;
+  color: rgba(245, 240, 230, 0.78);
+}
+
+.m2-hero-footnote img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.m2-hero-right {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--miremont-blue-deep);
+  min-height: 360px;
+}
+
+.m2-hero-carousel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.m2-hero-carousel .m-carousel-viewport {
+  flex: 1;
+  border-radius: 0;
+}
+
+.m2-hero-carousel .m-carousel-track,
+.m2-hero-carousel .m-carousel-slide {
+  height: 100%;
+}
+
+.m2-hero-carousel .m-carousel-slide img {
+  width: 100%;
+  height: 100%;
+  min-height: 360px;
+  max-height: 660px;
+  object-fit: cover;
+}
+
+.m2-hero-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px var(--space-3);
+  background-color: var(--miremont-blue-deep);
+  border-top: 1px solid var(--border-on-navy);
+}
+
+.m2-hero-bar .m-carousel-controls {
+  margin-top: 0;
+  width: 100%;
+}
+
+/* Bandeau 4 repères sur Crème */
+.m2-metrics {
+  border-bottom: 1px solid var(--border-on-cream);
+  padding-block: var(--space-6);
+}
+
+.m2-metrics-grid {
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 640px) {
+  .m2-metrics-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .m2-metrics-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.m2-metric-card {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  padding-left: var(--space-2);
+  border-left: 1px solid var(--border-on-cream);
+}
+
+.m2-metric-value {
+  font-family: var(--font-serif-titles);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--miremont-blue-night);
+  line-height: 1.2;
+}
+
+.m2-metric-label {
+  margin-top: 4px;
+  font-size: 0.875rem;
+  color: var(--miremont-taupe);
+}
+
+/* Sélecteur d'onglets des 3 Vocations (<= 5 couleurs simultanées par vue) */
+.m2-tabs-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.m2-tabs-intro {
+  max-width: 600px;
+}
+
+.m2-tabs-intro p {
+  margin-top: var(--space-2);
+  color: var(--miremont-taupe);
+}
+
+.m2-tablist {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.m2-tab-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 46px;
+  padding: 10px 20px;
+  background-color: var(--miremont-cream-elevated);
+  color: var(--miremont-charcoal);
+  border: 1px solid var(--border-on-cream-strong);
+  border-radius: var(--radius-sm);
+  font-weight: 500;
+  font-size: 0.9375rem;
+  cursor: pointer;
+  transition: background-color var(--transition-smooth), color var(--transition-smooth), border-color var(--transition-smooth);
+}
+
+.m2-tab-btn:hover {
+  border-color: var(--miremont-blue-night);
+}
+
+.m2-tab-btn[aria-selected="true"] {
+  background-color: var(--miremont-blue-night);
+  color: var(--miremont-cream);
+  border-color: var(--miremont-blue-night);
+}
+
+.m2-tab-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.m2-tab-dot--business { background-color: var(--miremont-slate); }
+.m2-tab-dot--events { background-color: var(--miremont-champagne); }
+.m2-tab-dot--academy { background-color: var(--miremont-bordeaux); }
+
+.m2-tabpanel {
+  margin-top: var(--space-4);
+  background-color: var(--miremont-cream-elevated);
+  border: 1px solid var(--border-on-cream);
+  border-left-width: 4px;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.m2-tabpanel[hidden] {
+  display: none;
+}
+
+.m2-tabpanel--business { border-left-color: var(--miremont-slate); }
+.m2-tabpanel--events {
+  border-left-color: var(--miremont-champagne);
+  background-color: var(--surface-events-tint);
+}
+.m2-tabpanel--academy { border-left-color: var(--miremont-bordeaux); }
+
+.m2-panel-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 900px) {
+  .m2-panel-grid {
+    grid-template-columns: 1.15fr 0.85fr;
+  }
+}
+
+.m2-panel-body {
+  padding: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+@media (min-width: 768px) {
+  .m2-panel-body {
+    padding: var(--space-6);
+  }
+}
+
+.m2-panel-lead {
+  margin-top: var(--space-2);
+  color: var(--miremont-charcoal);
+  line-height: 1.7;
+}
+
+.m2-panel-points {
+  list-style: none;
+  padding: 0;
+  margin: var(--space-4) 0;
+  display: grid;
+  gap: 12px;
+}
+
+@media (min-width: 640px) {
+  .m2-panel-points {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.m2-panel-points li {
+  padding: 12px 14px;
+  background-color: var(--miremont-cream);
+  border: 1px solid var(--border-on-cream);
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+}
+
+.m2-panel-points strong {
+  display: block;
+  color: var(--miremont-blue-night);
+  margin-bottom: 2px;
+}
+
+.m2-panel-media {
+  position: relative;
+  min-height: 280px;
+}
+
+.m2-panel-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Section Histoire & Comité */
+.m2-story-grid {
+  display: grid;
+  gap: var(--space-6);
+  align-items: center;
+}
+
+@media (min-width: 1024px) {
+  .m2-story-grid {
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: var(--space-8);
+  }
+}
+
+.m2-story-photo {
+  border: 1px solid var(--border-on-cream);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background-color: var(--miremont-cream-elevated);
+}
+
+.m2-story-photo img {
+  width: 100%;
+  aspect-ratio: 4 / 4.2;
+  object-fit: cover;
+}
+
+.m2-story-photo figcaption {
+  padding: 12px 16px;
+  font-size: 0.85rem;
+  color: var(--miremont-taupe);
+  border-top: 1px solid var(--border-on-cream);
+}
+
+.m2-story-text p + p {
+  margin-top: var(--space-2);
+}
+
+.m2-story-quote {
+  margin: var(--space-4) 0 0;
+  padding-left: var(--space-3);
+  border-left: 3px solid var(--miremont-blue-night);
+  font-family: var(--font-serif-titles);
+  font-style: italic;
+  font-size: 1.2rem;
+  color: var(--miremont-blue-night);
+}
+
+/* Section Miremont TV (Bleu Nuit) */
+.m2-tv-grid {
+  display: grid;
+  gap: var(--space-6);
+  align-items: center;
+}
+
+@media (min-width: 1024px) {
+  .m2-tv-grid {
+    grid-template-columns: 1.25fr 0.75fr;
+  }
+}
+
+.m2-tv-aside h2 {
+  margin-top: 12px;
+}
+
+.m2-tv-aside p {
+  margin-top: var(--space-2);
+  color: rgba(245, 240, 230, 0.84);
+}
+
+.m2-tv-meta-box {
+  margin-top: var(--space-4);
+  padding: var(--space-3);
+  border: 1px solid var(--border-on-navy);
+  border-radius: var(--radius-sm);
+  background-color: rgba(0, 21, 43, 0.65);
+  font-size: 0.9rem;
+}
+
+.m2-tv-meta-box dt {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--miremont-gold-ui);
+}
+
+.m2-tv-meta-box dd {
+  margin: 4px 0 14px;
+  color: var(--miremont-cream);
+}
+
+.m2-tv-meta-box dd:last-child {
+  margin-bottom: 0;
+}
+
+/* Section Comptoir Miremont (Asymétrique 2 colonnes sur Crème) */
+.m2-comptoir-layout {
+  display: grid;
+  gap: var(--space-6);
+  align-items: center;
+}
+
+@media (min-width: 1024px) {
+  .m2-comptoir-layout {
+    grid-template-columns: 0.8fr 1.2fr;
+  }
+}
+
+.m2-comptoir-copy p {
+  margin-top: var(--space-2);
+  color: var(--miremont-taupe);
+}
+
+.m2-comptoir-copy .btn-miremont {
+  margin-top: var(--space-4);
+}
+
+.m2-comptoir-mosaic {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-3);
+}
+
+.m2-comptoir-item {
+  background-color: var(--miremont-cream-elevated);
+  border: 1px solid var(--border-on-cream);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.m2-comptoir-item img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.m2-comptoir-item figcaption {
+  padding: 12px 14px;
+  font-family: var(--font-serif-titles);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--miremont-blue-night);
+}
+
+/* Section Correspondance du Président */
+.m2-letter-section {
+  border-top: 1px solid var(--border-on-cream);
+}
+
+.m2-letter-layout {
+  display: grid;
+  gap: var(--space-6);
+  align-items: center;
+}
+
+@media (min-width: 900px) {
+  .m2-letter-layout {
+    grid-template-columns: 0.55fr 1.45fr;
+    gap: var(--space-8);
+  }
+}
+
+.m2-letter-portrait-col {
+  text-align: center;
+}
+
+.m2-letter-portrait-col img {
+  width: 100%;
+  max-width: 300px;
+  margin-inline: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-on-cream);
+}
+
+.m2-letter-role {
+  margin-top: 12px;
+  font-size: 0.85rem;
+  color: var(--miremont-taupe);
+}
+
+.m2-letter-content {
+  padding: var(--space-4);
+  background-color: var(--miremont-cream-elevated);
+  border: 1px solid var(--border-on-cream);
+  border-radius: var(--radius-sm);
+}
+
+@media (min-width: 768px) {
+  .m2-letter-content {
+    padding: var(--space-6);
+  }
+}
+
+.m2-letter-content p {
+  margin-top: var(--space-2);
+  line-height: 1.76;
+}
+
+.m2-letter-signature-row {
+  margin-top: var(--space-4);
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--border-on-cream);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+/* CTA Contact final */
+.m2-cta-band {
+  border-top: 1px solid var(--border-on-cream);
+  padding-block: var(--space-8);
+}
+
+.m2-cta-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: var(--space-6);
+  background-color: var(--miremont-cream-elevated);
+  border: 1px solid var(--border-on-cream-strong);
+  border-radius: var(--radius-sm);
+}
+
+.m2-cta-copy {
+  max-width: 620px;
+}
+
+.m2-cta-copy p {
+  margin-top: 8px;
+  color: var(--miremont-taupe);
+}
+
+.m2-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}

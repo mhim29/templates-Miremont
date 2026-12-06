@@ -1,0 +1,534 @@
+/* ==========================================================================
+   MODÈLE 1 : CHRONIQUE PATRIMONIALE — ÉDITORIAL CLASSIQUE & SOLENNEL
+   ========================================================================== */
+
+/* Hero institutionnel encadré */
+.m1-hero {
+  position: relative;
+  background-color: var(--miremont-blue-night);
+  color: var(--miremont-cream);
+  overflow: hidden;
+  border-bottom: 1px solid var(--border-on-navy);
+}
+
+.m1-hero-bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.m1-hero-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 62% 42%;
+  opacity: 0.42;
+}
+
+.m1-hero-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    95deg,
+    rgba(0, 31, 63, 0.94) 0%,
+    rgba(0, 31, 63, 0.82) 48%,
+    rgba(0, 31, 63, 0.45) 100%
+  );
+}
+
+.m1-hero-content {
+  position: relative;
+  z-index: 2;
+  padding-top: var(--space-8);
+  padding-bottom: var(--space-8);
+}
+
+@media (min-width: 1024px) {
+  .m1-hero-content {
+    padding-top: var(--space-12);
+    padding-bottom: var(--space-8);
+  }
+}
+
+.m1-hero-grid {
+  display: grid;
+  gap: var(--space-6);
+  align-items: end;
+}
+
+@media (min-width: 1024px) {
+  .m1-hero-grid {
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: var(--space-8);
+  }
+}
+
+.m1-hero-lead {
+  margin-top: var(--space-3);
+  max-width: 56ch;
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  color: rgba(245, 240, 230, 0.9);
+}
+
+.m1-hero-actions {
+  margin-top: var(--space-4);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.m1-hero-seal-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: var(--space-4);
+  background-color: rgba(0, 21, 43, 0.72);
+  border: 1px solid var(--border-on-navy);
+  border-radius: var(--radius-md);
+}
+
+.m1-hero-seal-card img {
+  width: 136px;
+  height: 136px;
+  object-fit: contain;
+  margin-bottom: var(--space-2);
+}
+
+.m1-hero-seal-caption {
+  font-family: var(--font-serif-titles);
+  font-size: 1.0625rem;
+  font-style: italic;
+  color: var(--miremont-cream);
+}
+
+.m1-hero-seal-meta {
+  margin-top: 6px;
+  font-size: 0.8125rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--miremont-gold-ui);
+}
+
+/* Bandeau de repères au pied du Hero */
+.m1-facts-bar {
+  position: relative;
+  z-index: 2;
+  border-top: 1px solid var(--border-on-navy);
+  background-color: rgba(0, 21, 43, 0.65);
+}
+
+.m1-facts-grid {
+  display: grid;
+  gap: var(--space-3);
+  padding-block: var(--space-3);
+}
+
+@media (min-width: 768px) {
+  .m1-facts-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-4);
+  }
+}
+
+.m1-fact-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.m1-fact-title {
+  font-family: var(--font-serif-titles);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--miremont-cream);
+}
+
+.m1-fact-desc {
+  font-size: 0.875rem;
+  color: rgba(245, 240, 230, 0.8);
+}
+
+/* Section Mission éditoriale */
+.m1-mission-grid {
+  display: grid;
+  gap: var(--space-6);
+  align-items: center;
+}
+
+@media (min-width: 1024px) {
+  .m1-mission-grid {
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: var(--space-8);
+  }
+}
+
+.m1-mission-text p + p {
+  margin-top: var(--space-2);
+}
+
+.m1-mission-intro {
+  margin-top: var(--space-3);
+  font-size: 1.0625rem;
+  line-height: 1.72;
+}
+
+.m1-quote {
+  margin: var(--space-4) 0 0;
+  padding: var(--space-3) var(--space-3);
+  border-left: 3px solid var(--miremont-blue-night);
+  background-color: var(--miremont-cream-elevated);
+  font-family: var(--font-serif-titles);
+  font-size: 1.2rem;
+  font-style: italic;
+  line-height: 1.5;
+  color: var(--miremont-blue-night);
+}
+
+.m1-media-frame {
+  position: relative;
+  padding: 12px;
+  border: 1px solid var(--border-on-cream);
+  background-color: var(--miremont-cream-elevated);
+  border-radius: var(--radius-sm);
+}
+
+.m1-media-frame img {
+  width: 100%;
+  aspect-ratio: 4 / 4.2;
+  object-fit: cover;
+  border-radius: 2px;
+}
+
+.m1-media-caption {
+  margin-top: 10px;
+  font-size: 0.8125rem;
+  color: var(--miremont-taupe);
+}
+
+/* Section Les 3 Vocations du Cercle */
+.m1-section-head {
+  max-width: 680px;
+}
+
+.m1-section-head p {
+  margin-top: var(--space-2);
+  color: var(--miremont-taupe);
+}
+
+.surface-navy .m1-section-head p {
+  color: rgba(245, 240, 230, 0.82);
+}
+
+.m1-pillars-grid {
+  margin-top: var(--space-6);
+  display: grid;
+  gap: var(--space-4);
+}
+
+@media (min-width: 900px) {
+  .m1-pillars-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.m1-pillar-card {
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-4);
+  background-color: var(--miremont-cream-elevated);
+  border: 1px solid var(--border-on-cream);
+  border-top-width: 4px;
+  border-radius: var(--radius-sm);
+  transition: transform var(--transition-smooth), box-shadow var(--transition-smooth);
+}
+
+.m1-pillar-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 32px rgba(0, 31, 63, 0.08);
+}
+
+/* Accents transversaux mesurés (<= 2% surface globale) */
+.m1-pillar-card--business {
+  border-top-color: var(--miremont-slate);
+}
+
+.m1-pillar-card--events {
+  border-top-color: var(--miremont-champagne);
+  background-color: var(--surface-events-tint);
+}
+
+.m1-pillar-card--academy {
+  border-top-color: var(--miremont-bordeaux);
+}
+
+.m1-pillar-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+}
+
+.m1-pillar-num {
+  font-family: var(--font-serif-titles);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--miremont-taupe);
+}
+
+.m1-pillar-desc {
+  margin-top: var(--space-2);
+  color: var(--miremont-charcoal);
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.m1-pillar-list {
+  list-style: none;
+  padding: 0;
+  margin: var(--space-3) 0 var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.875rem;
+  color: var(--miremont-taupe);
+  flex: 1;
+}
+
+.m1-pillar-list li {
+  padding-left: 16px;
+  position: relative;
+}
+
+.m1-pillar-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 9px;
+  width: 6px;
+  height: 1px;
+  background-color: var(--miremont-blue-night);
+}
+
+.m1-pillar-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  font-weight: 500;
+  font-size: 0.9375rem;
+  color: var(--miremont-blue-night);
+  text-decoration: none;
+  border-top: 1px solid var(--border-on-cream);
+  padding-top: var(--space-2);
+  transition: gap var(--transition-smooth);
+}
+
+.m1-pillar-link:hover {
+  gap: 12px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Section Patrimoine & Miremont TV (Bleu Nuit) */
+.m1-media-split {
+  margin-top: var(--space-6);
+  display: grid;
+  gap: var(--space-6);
+  align-items: start;
+}
+
+@media (min-width: 1024px) {
+  .m1-media-split {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-6);
+  }
+}
+
+.m1-carousel-frame {
+  aspect-ratio: 16 / 10;
+  border: 1px solid var(--border-on-navy);
+}
+
+.m1-slide-caption {
+  padding: 12px 16px;
+  background-color: var(--miremont-blue-deep);
+  font-size: 0.875rem;
+  color: rgba(245, 240, 230, 0.88);
+}
+
+.m1-video-meta {
+  margin-bottom: var(--space-2);
+  font-size: 0.92rem;
+  color: rgba(245, 240, 230, 0.86);
+  line-height: 1.55;
+}
+
+/* Section Comptoir Miremont (sur Crème) */
+.m1-comptoir-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.m1-comptoir-grid {
+  margin-top: var(--space-6);
+  display: grid;
+  gap: var(--space-3);
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 640px) {
+  .m1-comptoir-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .m1-comptoir-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.m1-product-card {
+  background-color: var(--miremont-cream-elevated);
+  border: 1px solid var(--border-on-cream);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.m1-product-img {
+  aspect-ratio: 4 / 4;
+  overflow: hidden;
+  background-color: #ebe3d5;
+}
+
+.m1-product-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.m1-product-card:hover .m1-product-img img {
+  transform: scale(1.04);
+}
+
+.m1-product-body {
+  padding: var(--space-3);
+}
+
+.m1-product-cat {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--miremont-taupe);
+}
+
+.m1-product-title {
+  margin-top: 6px;
+  font-size: 1.125rem;
+}
+
+/* Section Lettre du Président */
+.m1-letter-wrap {
+  max-width: 980px;
+  margin-inline: auto;
+  padding: var(--space-6) var(--space-4);
+  background-color: var(--miremont-cream-elevated);
+  border: 1px solid var(--border-on-cream);
+  border-radius: var(--radius-sm);
+}
+
+@media (min-width: 768px) {
+  .m1-letter-wrap {
+    padding: var(--space-8);
+  }
+}
+
+.m1-letter-grid {
+  margin-top: var(--space-4);
+  display: grid;
+  gap: var(--space-6);
+  align-items: start;
+}
+
+@media (min-width: 768px) {
+  .m1-letter-grid {
+    grid-template-columns: 1.35fr 0.65fr;
+  }
+}
+
+.m1-letter-body p {
+  font-size: 1.03rem;
+  line-height: 1.78;
+  color: var(--miremont-charcoal);
+}
+
+.m1-letter-body p + p {
+  margin-top: var(--space-2);
+}
+
+.m1-letter-portrait img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-on-cream);
+}
+
+.m1-letter-sign {
+  margin-top: var(--space-4);
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--border-on-cream);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.m1-letter-seal {
+  width: 68px;
+  height: 68px;
+  object-fit: contain;
+}
+
+/* Bandeau Contact sur Crème */
+.m1-contact-box {
+  border-top: 1px solid var(--border-on-cream);
+  text-align: center;
+}
+
+.m1-contact-inner {
+  max-width: 640px;
+  margin-inline: auto;
+}
+
+.m1-contact-inner p {
+  margin-top: var(--space-2);
+  color: var(--miremont-taupe);
+}
+
+.m1-contact-actions {
+  margin-top: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.m1-contact-mail {
+  font-size: 0.9375rem;
+  color: var(--miremont-blue-night);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}

@@ -1,0 +1,291 @@
+/* ==========================================================================
+   PORTAIL DE PRÉSENTATION COMPARATIVE — 3 MODÈLES DE PAGE INDEX
+   ========================================================================== */
+
+.pres-hero {
+  background-color: var(--miremont-blue-night);
+  color: var(--miremont-cream);
+  padding-block: var(--space-6);
+  border-bottom: 1px solid var(--border-on-navy);
+}
+
+.pres-hero-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.pres-brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.pres-brand img {
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+}
+
+.pres-subtitle {
+  margin-top: 8px;
+  max-width: 64ch;
+  color: rgba(245, 240, 230, 0.85);
+}
+
+/* Barre de contrôle du comparateur */
+.pres-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  background-color: var(--miremont-blue-deep);
+  color: var(--miremont-cream);
+  border-bottom: 1px solid var(--border-on-navy);
+  padding-block: 12px;
+}
+
+.pres-toolbar-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.pres-btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pres-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 16px;
+  background-color: transparent;
+  color: var(--miremont-cream);
+  border: 1px solid rgba(207, 166, 88, 0.42);
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color var(--transition-smooth), color var(--transition-smooth), border-color var(--transition-smooth);
+}
+
+.pres-switch:hover {
+  background-color: rgba(207, 166, 88, 0.14);
+}
+
+.pres-switch[aria-pressed="true"] {
+  background-color: var(--miremont-gold-ui);
+  color: var(--miremont-charcoal);
+  border-color: var(--miremont-gold-ui);
+  font-weight: 600;
+}
+
+/* Scène d'aperçu iframe responsive */
+.pres-stage-section {
+  background-color: #e8e0d2;
+  padding-block: var(--space-4);
+  border-bottom: 1px solid var(--border-on-cream-strong);
+}
+
+.pres-stage-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: var(--space-2);
+}
+
+.pres-stage-title {
+  font-family: var(--font-serif-titles);
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--miremont-blue-night);
+}
+
+.pres-stage-desc {
+  font-size: 0.92rem;
+  color: var(--miremont-taupe);
+}
+
+.pres-viewport-shell {
+  width: 100%;
+  margin-inline: auto;
+  background-color: var(--miremont-cream);
+  border: 1px solid var(--border-on-cream-strong);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 31, 63, 0.14);
+  transition: max-width 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.pres-viewport-shell.is-desktop { max-width: 100%; }
+.pres-viewport-shell.is-tablet { max-width: 780px; }
+.pres-viewport-shell.is-mobile { max-width: 390px; }
+
+.pres-iframe {
+  display: block;
+  width: 100%;
+  height: 78vh;
+  min-height: 620px;
+  border: 0;
+  background-color: var(--miremont-cream);
+}
+
+/* Cartes de comparaison des 3 directions */
+.pres-cards-grid {
+  margin-top: var(--space-6);
+  display: grid;
+  gap: var(--space-4);
+}
+
+@media (min-width: 960px) {
+  .pres-cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.pres-card {
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-4);
+  background-color: var(--miremont-cream-elevated);
+  border: 1px solid var(--border-on-cream);
+  border-top: 4px solid var(--miremont-blue-night);
+  border-radius: var(--radius-sm);
+}
+
+.pres-card-tag {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--miremont-taupe);
+}
+
+.pres-card h3 {
+  margin-top: 8px;
+  color: var(--miremont-blue-night);
+}
+
+.pres-card-summary {
+  margin-top: 12px;
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.pres-card-list {
+  list-style: none;
+  padding: 0;
+  margin: var(--space-3) 0 var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: var(--miremont-taupe);
+  flex: 1;
+}
+
+.pres-card-list li {
+  padding-left: 16px;
+  position: relative;
+}
+
+.pres-card-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 6px;
+  height: 1px;
+  background-color: var(--miremont-blue-night);
+}
+
+.pres-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-top: var(--space-2);
+  border-top: 1px solid var(--border-on-cream);
+}
+
+/* Tableau comparatif & conformité */
+.pres-table-wrap {
+  margin-top: var(--space-4);
+  overflow-x: auto;
+  border: 1px solid var(--border-on-cream);
+  border-radius: var(--radius-sm);
+  background-color: var(--miremont-cream-elevated);
+}
+
+.pres-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 720px;
+  font-size: 0.92rem;
+}
+
+.pres-table th,
+.pres-table td {
+  text-align: left;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--border-on-cream);
+  vertical-align: top;
+}
+
+.pres-table th {
+  background-color: var(--miremont-blue-night);
+  color: var(--miremont-cream);
+  font-family: var(--font-serif-titles);
+  font-weight: 600;
+}
+
+.pres-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+/* Grille conformité & note de conflits */
+.pres-audit-grid {
+  margin-top: var(--space-6);
+  display: grid;
+  gap: var(--space-4);
+}
+
+@media (min-width: 900px) {
+  .pres-audit-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.pres-audit-box {
+  padding: var(--space-4);
+  background-color: var(--miremont-cream-elevated);
+  border: 1px solid var(--border-on-cream);
+  border-radius: var(--radius-sm);
+}
+
+.pres-audit-box--alert {
+  border-left: 4px solid var(--miremont-bordeaux);
+}
+
+.pres-audit-list {
+  margin: var(--space-3) 0 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.92rem;
+}
+
+.pres-footer-bottom {
+  margin-top: 0;
+  border-top: 0;
+  padding-top: 0;
+}

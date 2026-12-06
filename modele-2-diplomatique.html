@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modèle 2 : Salon Diplomatique — Cercle International – Château de Miremont</title>
+  <meta name="description" content="Cercle International du Château de Miremont à Feluy, à 20 min de Bruxelles : Centre d'Affaires International, Cérémonies & Événements et Académie dans un domaine privé de 5 hectares.">
+  <meta name="theme-color" content="#001F3F">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Allison&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/modele-2.css">
+</head>
+<body>
+  <a href="#contenu-principal" class="skip-link">Aller au contenu principal</a>
+
+  <!-- Bandeau comparateur de maquettes -->
+  <aside class="preview-ribbon" aria-label="Navigation entre les propositions d'accueil">
+    <div class="container-miremont preview-ribbon-inner">
+      <span><strong>Proposition 2 / 4</strong> — Salon Diplomatique (Split-screen, onglets sectoriels &amp; WebGL discret)</span>
+      <nav class="preview-ribbon-links" aria-label="Changer de proposition">
+        <a href="presentation.html" class="preview-pill">Vue comparative</a>
+        <a href="modele-1-patrimoine.html" class="preview-pill">Modèle 1</a>
+        <a href="modele-2-diplomatique.html" class="preview-pill" aria-current="page">Modèle 2</a>
+        <a href="modele-3-galerie.html" class="preview-pill">Modèle 3</a>
+        <a href="modele-4-club-prive.html" class="preview-pill">Modèle 4</a>
+      </nav>
+    </div>
+  </aside>
+
+  <!-- En-tête institutionnel -->
+  <header class="site-header" data-site-header>
+    <div class="container-miremont header-inner">
+      <a href="#hero" class="brand-lockup" aria-label="Cercle International – Château de Miremont, accueil">
+        <span class="cercle-seal-wrap">
+          <img src="assets/images/logo-v4-5-192.webp" alt="Emblème officiel du Cercle International du Château de Miremont" width="192" height="188" class="cercle-seal-img" loading="eager">
+        </span>
+        <span class="brand-wordmark">
+          <span class="brand-wordmark-main">Cercle International</span>
+          <span class="brand-wordmark-sub">Château de Miremont</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navigation principale">
+        <a href="#hero" class="nav-link" aria-current="page">Accueil</a>
+        <div class="nav-dropdown" data-dropdown>
+          <button type="button" class="nav-dropdown-btn" data-dropdown-btn aria-expanded="false" aria-controls="m2-dd-cercle">
+            Le Cercle
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 6l4 4 4-4"/></svg>
+          </button>
+          <div id="m2-dd-cercle" class="nav-dropdown-panel" data-dropdown-panel hidden>
+            <a href="#domaine">Histoire &amp; Comité</a>
+            <a href="#president">Lettre du Président</a>
+            <a href="#miremont-tv">Miremont TV</a>
+          </div>
+        </div>
+        <a href="#vocations" class="nav-link">Les 3 Vocations</a>
+        <a href="#comptoir" class="nav-link">Le Comptoir</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-utils">
+        <label for="m2-lang" class="sr-only">Choisir la langue</label>
+        <select id="m2-lang" class="lang-select" data-lang-select aria-label="Choisir la langue">
+          <option value="fr" selected>FR</option>
+          <option value="en">EN</option>
+          <option value="de">DE</option>
+          <option value="hi">HI</option>
+        </select>
+        <a href="#contact" class="btn-miremont btn-primary-parent btn-header-member">Espace Membre</a>
+        <button type="button" class="mobile-menu-btn" data-mobile-open aria-expanded="false" aria-controls="m2-mobile-drawer" aria-label="Ouvrir le menu de navigation">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="m2-mobile-drawer" class="mobile-drawer" data-mobile-drawer hidden>
+    <div class="mobile-drawer-head">
+      <span class="brand-wordmark-main">Château de Miremont</span>
+      <button type="button" class="mobile-menu-btn" data-mobile-close aria-label="Fermer le menu de navigation">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <nav aria-label="Navigation mobile">
+      <ul class="mobile-nav-list">
+        <li><a href="#hero">Accueil</a></li>
+        <li><a href="#vocations">Les 3 Vocations</a></li>
+        <li><a href="#domaine">Histoire &amp; Comité</a></li>
+        <li><a href="#miremont-tv">Miremont TV</a></li>
+        <li><a href="#comptoir">Le Comptoir Miremont</a></li>
+        <li><a href="#president">Lettre du Président</a></li>
+        <li><a href="#contact">Contact &amp; Rendez-vous</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <main id="contenu-principal">
+    <!-- 1. HERO SPLIT-SCREEN ARCHITECTURAL + WEBGL MÉRIDIENS -->
+    <section id="hero" class="m2-hero surface-navy" aria-labelledby="m2-hero-title">
+      <div class="m2-hero-left">
+        <canvas id="m2-meridians-webgl" class="m2-webgl-bg" aria-hidden="true"></canvas>
+        <div class="m2-hero-copy">
+          <span class="eyebrow">Cercle privé international · Feluy, Belgique</span>
+          <h1 id="m2-hero-title" class="m2-hero-title">Château de Miremont : affaires, réceptions et transmission aux portes de Bruxelles</h1>
+          <div class="rule-accent" aria-hidden="true"></div>
+          <p class="m2-hero-lead">
+            À vingt minutes de la capitale européenne, une propriété familiale de cinq hectares rassemble dirigeants, représentants institutionnels et partenaires dans un cadre confidentiel.
+          </p>
+          <div class="m2-hero-actions">
+            <a href="#vocations" class="btn-miremont btn-primary-parent">Explorer les 3 pôles</a>
+            <a href="#contact" class="btn-miremont btn-ghost-light">Solliciter un entretien</a>
+          </div>
+          <div class="m2-hero-footnote">
+            <img src="assets/images/logo-v4-5-192.webp" alt="" width="192" height="188" aria-hidden="true" loading="eager">
+            <span>Accès réservé aux membres, invités et partenaires sur rendez-vous.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="m2-hero-right">
+        <div class="m2-hero-carousel" data-miremont-carousel data-autoplay="false" role="region" aria-roledescription="carrousel" aria-label="Photographies du domaine de Miremont" tabindex="0">
+          <div class="m-carousel-viewport">
+            <div class="m-carousel-track" data-carousel-track>
+              <figure class="m-carousel-slide">
+                <img src="assets/images/chateau-allee.webp" alt="Allée courbe bordée de pelouses conduisant au Château de Miremont" width="1290" height="1301" loading="eager">
+              </figure>
+              <figure class="m-carousel-slide">
+                <img src="assets/images/chateau-facade-soleil.webp" alt="Façade en briques et pierre bleue du Château de Miremont en fin de journée" width="1289" height="941" loading="lazy">
+              </figure>
+              <figure class="m-carousel-slide">
+                <img src="assets/images/chateau-portail.webp" alt="Portail d'entrée du domaine ouvrant sur le parc arboré" width="1600" height="1099" loading="lazy">
+              </figure>
+            </div>
+          </div>
+          <div class="m2-hero-bar">
+            <div class="m-carousel-controls">
+              <div class="m-carousel-btns">
+                <button type="button" class="m-carousel-btn" data-carousel-prev aria-label="Vue précédente">‹</button>
+                <button type="button" class="m-carousel-btn" data-carousel-next aria-label="Vue suivante">›</button>
+                <button type="button" class="m-carousel-btn" data-carousel-toggle aria-pressed="true">Lecture</button>
+              </div>
+              <div class="m-carousel-dots" data-carousel-dots></div>
+              <span class="sr-only" aria-live="polite" data-carousel-status>Diapositive 1 sur 3</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. BANDEAU DE REPÈRES CONCRETS (CRÈME) -->
+    <section class="surface-cream m2-metrics" aria-label="Repères du domaine">
+      <div class="container-miremont m2-metrics-grid">
+        <div class="m2-metric-card" data-reveal>
+          <span class="icon-gold-badge icon-gold-badge--sm" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2"/></svg>
+          </span>
+          <div>
+            <p class="m2-metric-value">20 min de Bruxelles</p>
+            <p class="m2-metric-label">7181 Feluy, au carrefour européen</p>
+          </div>
+        </div>
+        <div class="m2-metric-card" data-reveal>
+          <span class="icon-gold-badge icon-gold-badge--sm" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 20h16M7 20V10l5-5 5 5v10"/></svg>
+          </span>
+          <div>
+            <p class="m2-metric-value">5 hectares clos</p>
+            <p class="m2-metric-label">Château familial, salons et parc</p>
+          </div>
+        </div>
+        <div class="m2-metric-card" data-reveal>
+          <span class="icon-gold-badge icon-gold-badge--sm" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3" y="4" width="7" height="7"/><rect x="14" y="4" width="7" height="7"/><rect x="8.5" y="13" width="7" height="7"/></svg>
+          </span>
+          <div>
+            <p class="m2-metric-value">3 pôles dédiés</p>
+            <p class="m2-metric-label">Affaires, Événements et Académie</p>
+          </div>
+        </div>
+        <div class="m2-metric-card" data-reveal>
+          <span class="icon-gold-badge icon-gold-badge--sm" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a13 13 0 0 1 0 18M12 3a13 13 0 0 0 0 18"/></svg>
+          </span>
+          <div>
+            <p class="m2-metric-value">4 langues</p>
+            <p class="m2-metric-label">Français, anglais, allemand, hindi</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EXPLORATEUR DES 3 VOCATIONS PAR ONGLETS (<= 5 COULEURS ACTIVES) -->
+    <section id="vocations" class="surface-cream section-pad" aria-labelledby="m2-vocations-title">
+      <div class="container-miremont">
+        <div class="m2-tabs-head" data-reveal>
+          <div class="m2-tabs-intro">
+            <span class="eyebrow">Architecture de marque</span>
+            <h2 id="m2-vocations-title" class="mt-2">Trois vocations complémentaires sous un même sceau</h2>
+            <div class="rule-accent" aria-hidden="true"></div>
+            <p>Sélectionnez un pôle pour consulter ses prestations concrètes et son univers dédié.</p>
+          </div>
+
+          <div class="m2-tablist" role="tablist" aria-label="Les trois vocations du Cercle" data-vocation-tabs>
+            <button type="button" role="tab" id="tab-affaires" aria-controls="panel-affaires" aria-selected="true" tabindex="0" class="m2-tab-btn">
+              <span class="m2-tab-dot m2-tab-dot--business" aria-hidden="true"></span>
+              Centre d'Affaires
+            </button>
+            <button type="button" role="tab" id="tab-evenements" aria-controls="panel-evenements" aria-selected="false" tabindex="-1" class="m2-tab-btn">
+              <span class="m2-tab-dot m2-tab-dot--events" aria-hidden="true"></span>
+              Cérémonies &amp; Événements
+            </button>
+            <button type="button" role="tab" id="tab-academie" aria-controls="panel-academie" aria-selected="false" tabindex="-1" class="m2-tab-btn">
+              <span class="m2-tab-dot m2-tab-dot--academy" aria-hidden="true"></span>
+              Académie
+            </button>
+          </div>
+        </div>
+
+        <!-- Panneau 1 : Centre d'Affaires (Signature Gris Ardoise) -->
+        <div id="panel-affaires" role="tabpanel" aria-labelledby="tab-affaires" class="m2-tabpanel m2-tabpanel--business">
+          <div class="m2-panel-grid">
+            <div class="m2-panel-body">
+              <span class="eyebrow">Pôle 01 · Signature Gris Ardoise</span>
+              <h3 class="mt-2">Centre d'Affaires International</h3>
+              <p class="m2-panel-lead">
+                Domiciliez votre société au Château de Miremont et réunissez vos partenaires dans des salons privés, appuyés par un réseau d'experts juridiques, fiscaux et commerciaux.
+              </p>
+              <ul class="m2-panel-points">
+                <li><strong>Adresse &amp; Salons</strong>Siège social, gestion du courrier et salons à la demi-journée ou journée.</li>
+                <li><strong>Juridique &amp; Compliance</strong>Droit des sociétés, RGPD, cybersécurité et due diligence internationale.</li>
+                <li><strong>Fiscalité &amp; Finance</strong>Optimisation patrimoniale, fiduciaire et conventions internationales.</li>
+                <li><strong>Développement &amp; IA</strong>Miremont TV, outils IA, communication et réseau d'ambassadeurs.</li>
+              </ul>
+              <div>
+                <a href="#contact" class="btn-miremont btn-pillar-business">Contacter le Centre d'Affaires</a>
+              </div>
+            </div>
+            <div class="m2-panel-media">
+              <img src="assets/images/chateau-facade-soleil.webp" alt="Façade du Château de Miremont accueillant le Centre d'Affaires International" width="1289" height="941" loading="lazy">
+            </div>
+          </div>
+        </div>
+
+        <!-- Panneau 2 : Cérémonies & Événements (Signature Champagne Solaire) -->
+        <div id="panel-evenements" role="tabpanel" aria-labelledby="tab-evenements" class="m2-tabpanel m2-tabpanel--events" hidden>
+          <div class="m2-panel-grid">
+            <div class="m2-panel-body">
+              <span class="eyebrow">Pôle 02 · Signature Champagne Solaire</span>
+              <h3 class="mt-2">Cérémonies &amp; Événements</h3>
+              <p class="m2-panel-lead">
+                Le château et son parc de cinq hectares accueillent réceptions privées, rencontres institutionnelles, dîners de chefs et rendez-vous culturels dans un cadre préservé.
+              </p>
+              <ul class="m2-panel-points">
+                <li><strong>Réceptions privées</strong>Dîners de gala, mariages, cocktails et concours d'élégance automobile.</li>
+                <li><strong>Rencontres d'affaires</strong>Séminaires, assemblées générales, tables rondes et lancements.</li>
+                <li><strong>Culture &amp; Arts</strong>Concerts, expositions, rencontres littéraires et défilés.</li>
+                <li><strong>Gastronomie</strong>Dîners avec chefs invités, dégustations œnologiques et arts de la table.</li>
+              </ul>
+              <div>
+                <a href="#contact" class="btn-miremont btn-pillar-events">Organiser un événement</a>
+              </div>
+            </div>
+            <div class="m2-panel-media">
+              <img src="assets/images/voitures-collection.webp" alt="Concours d'élégance automobile sur la pelouse du Château de Miremont" width="1196" height="896" loading="lazy">
+            </div>
+          </div>
+        </div>
+
+        <!-- Panneau 3 : Académie (Signature Bordeaux Velours) -->
+        <div id="panel-academie" role="tabpanel" aria-labelledby="tab-academie" class="m2-tabpanel m2-tabpanel--academy" hidden>
+          <div class="m2-panel-grid">
+            <div class="m2-panel-body">
+              <span class="eyebrow">Pôle 03 · Signature Bordeaux Velours</span>
+              <h3 class="mt-2">Académie de Miremont</h3>
+              <p class="m2-panel-lead">
+                Des parcours modulaires construits sur devis, suivis au château ou à distance, combinant formation, restauration personnalisée et conciergerie de séjour.
+              </p>
+              <ul class="m2-panel-points">
+                <li><strong>Technologies &amp; IA</strong>IA générative, blockchain, cybersécurité et gouvernance numérique.</li>
+                <li><strong>Finance &amp; Leadership</strong>Private equity, gestion de patrimoine, stratégie et management.</li>
+                <li><strong>Santé &amp; Voix</strong>Santé préventive, gestion du stress et performance mentale.</li>
+                <li><strong>Gastronomie</strong>Masterclass de chefs, œnologie et savoir-faire du terroir.</li>
+              </ul>
+              <div>
+                <a href="#contact" class="btn-miremont btn-pillar-academy">Demander le programme de l'Académie</a>
+              </div>
+            </div>
+            <div class="m2-panel-media">
+              <img src="assets/images/parc-pelouse.webp" alt="Pelouse et arbres centenaires du parc du Château de Miremont" width="1248" height="862" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. HISTOIRE & COMITÉ (CRÈME) -->
+    <section id="domaine" class="surface-cream section-pad pt-0" aria-labelledby="m2-story-title">
+      <div class="container-miremont m2-story-grid">
+        <figure class="m2-story-photo" data-reveal="left">
+          <img src="assets/images/comite-escalier.webp" alt="Comité du Cercle International réuni dans le grand escalier du Château de Miremont" width="1100" height="1266" loading="lazy">
+          <figcaption>Le comité du Cercle International au Château de Miremont.</figcaption>
+        </figure>
+
+        <div class="m2-story-text" data-reveal="right">
+          <span class="eyebrow">Ancrage &amp; Gouvernance</span>
+          <h2 id="m2-story-title" class="mt-2">Plus qu'une demeure historique, une communauté tournée vers l'action</h2>
+          <div class="rule-accent" aria-hidden="true"></div>
+          <p class="mt-3">
+            À l'initiative de Nicolas et Charles-Antoine Paternostre de La Mairieu, propriétaires du domaine, le Château de Miremont prolonge plusieurs générations d'histoire en ouvrant ses salons aux échanges internationaux.
+          </p>
+          <p>
+            Chaque membre rejoint un réseau fondé sur la confiance mutuelle, la transparence et une charte éthique partagée, réunissant entrepreneurs, juristes, financiers, créateurs et représentants institutionnels.
+          </p>
+          <blockquote class="m2-story-quote">
+            « Créer de la valeur dans une relation de confiance durable, et unir nos compétences et nos cultures pour bâtir l'avenir ensemble. »
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. MIREMONT TV (BLEU NUIT) -->
+    <section id="miremont-tv" class="surface-navy section-pad" aria-labelledby="m2-tv-title">
+      <div class="container-miremont m2-tv-grid">
+        <div class="video-facade" data-video-facade data-video-src="../../old site www.chateau-miremont.geonatsat.fr/videos/le-chateau.mp4" data-video-poster="assets/images/video-poster.webp">
+          <img src="assets/images/video-poster.webp" alt="Interview de Charles-Antoine Paternostre de La Mairieu devant le château" width="1200" height="675" loading="lazy">
+          <button type="button" class="video-play-btn" data-video-play aria-label="Lire l'entretien vidéo Miremont TV">
+            <span class="video-play-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            </span>
+            <span class="video-play-label">Lancer l'entretien Miremont TV</span>
+          </button>
+        </div>
+
+        <div class="m2-tv-aside" data-reveal>
+          <span class="eyebrow">Miremont TV</span>
+          <h2 id="m2-tv-title">Faire vivre le patrimoine par la rencontre</h2>
+          <div class="rule-accent" aria-hidden="true"></div>
+          <p>
+            Découvrez la vision du domaine et les projets en cours à travers l'entretien tourné devant la façade du château.
+          </p>
+          <dl class="m2-tv-meta-box">
+            <dt>Intervenant</dt>
+            <dd>Charles-Antoine Paternostre de La Mairieu</dd>
+            <dt>Présentation</dt>
+            <dd>Mareva Di Dio, directrice de Miremont TV</dd>
+            <dt>Date d'enregistrement</dt>
+            <dd>17 septembre 2026 · Feluy</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. LE COMPTOIR MIREMONT (CRÈME) -->
+    <section id="comptoir" class="surface-cream section-pad" aria-labelledby="m2-comptoir-title">
+      <div class="container-miremont m2-comptoir-layout">
+        <div class="m2-comptoir-copy" data-reveal="left">
+          <span class="eyebrow">Épicerie fine &amp; Cave</span>
+          <h2 id="m2-comptoir-title" class="mt-2">Le Comptoir Miremont</h2>
+          <div class="rule-accent" aria-hidden="true"></div>
+          <p>
+            Conçue avec des artisans sélectionnés, la collection du Comptoir rassemble chocolats grands crus, miel de fleurs, pâte à tartiner aux noisettes du Piémont, cuvée de bulles brut et bières brassées au château.
+          </p>
+          <a href="#contact" class="btn-miremont btn-primary-navy">Consulter la sélection complète</a>
+        </div>
+
+        <div class="m2-comptoir-mosaic" data-reveal="right">
+          <figure class="m2-comptoir-item">
+            <img src="assets/images/comptoir-chocolats.webp" alt="Tablettes de chocolat noir, blanc et lait Château de Miremont" width="900" height="600" loading="lazy">
+            <figcaption>Chocolats artisanaux</figcaption>
+          </figure>
+          <figure class="m2-comptoir-item">
+            <img src="assets/images/comptoir-bieres.webp" alt="Quatre bières artisanales brassées au Château de Miremont" width="900" height="720" loading="lazy">
+            <figcaption>Bières brassées au château</figcaption>
+          </figure>
+          <figure class="m2-comptoir-item">
+            <img src="assets/images/comptoir-miel.webp" alt="Pot de miel de fleurs Château de Miremont" width="900" height="900" loading="lazy">
+            <figcaption>Miel de fleurs</figcaption>
+          </figure>
+          <figure class="m2-comptoir-item">
+            <img src="assets/images/comptoir-pate-tartiner.webp" alt="Pâte à tartiner chocolat et noisettes du Piémont" width="900" height="900" loading="lazy">
+            <figcaption>Pâte à tartiner Piémont</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CORRESPONDANCE DU PRÉSIDENT (CRÈME) -->
+    <section id="president" class="surface-cream section-pad m2-letter-section" aria-labelledby="m2-letter-title">
+      <div class="container-miremont m2-letter-layout">
+        <div class="m2-letter-portrait-col" data-reveal="left">
+          <img src="assets/images/president-charles-antoine.webp" alt="Portrait de Charles-Antoine Paternostre de La Mairieu" width="720" height="901" loading="lazy">
+          <p class="m2-letter-role">Charles-Antoine Paternostre de La Mairieu</p>
+        </div>
+
+        <div class="m2-letter-content" data-reveal="right">
+          <span class="eyebrow">Message du Président</span>
+          <h2 id="m2-letter-title" class="mt-2">Le Cercle ne s'écrit pas au singulier</h2>
+          <div class="rule-accent" aria-hidden="true"></div>
+          <p>Chères Amies, Chers Amis, Chers membres,</p>
+          <p>Le Cercle de Miremont ne s'écrit pas au singulier. Il n'a de réalité que par l'union et l'interaction de celles et ceux qui le font vivre.</p>
+          <p>Si nous sommes rassemblés aujourd'hui avec cette belle vocation d'échanges internationaux autour de notre comptoir sublimé par nos maîtres artisans, ce cœur qui bat est nôtre.</p>
+          <p>C'est ensemble, par votre présence, votre élan et votre passion, que nous donnerons toute sa vie et son avenir à cette œuvre collective.</p>
+          <div class="m2-letter-signature-row">
+            <p class="signature-honneur">Charles-Antoine Paternostre de La Mairieu</p>
+            <img src="assets/images/sceau-bleu.webp" alt="" width="160" height="164" class="seal-accent-sm" aria-hidden="true" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. ACCÈS SUR RENDEZ-VOUS (CRÈME) -->
+    <section id="contact" class="surface-cream m2-cta-band" aria-labelledby="m2-cta-title">
+      <div class="container-miremont">
+        <div class="m2-cta-box" data-reveal>
+          <div class="m2-cta-copy">
+            <span class="eyebrow">Accès privé · 7181 Feluy</span>
+            <h2 id="m2-cta-title" class="mt-2">Planifier un entretien ou une visite du domaine</h2>
+            <p>Le Château de Miremont reçoit exclusivement sur rendez-vous ou invitation. Écrivez à notre équipe pour toute demande de partenariat ou d'adhésion.</p>
+          </div>
+          <div class="m2-cta-actions">
+            <a href="mailto:contact@chateau-miremont.be" class="btn-miremont btn-primary-navy">Nous écrire</a>
+            <a href="mailto:contact@chateau-miremont.be" class="btn-miremont btn-ghost-dark">contact@chateau-miremont.be</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pied de page institutionnel -->
+  <footer class="site-footer">
+    <div class="container-miremont">
+      <div class="footer-grid">
+        <div>
+          <span class="cercle-seal-wrap pl-0">
+            <img src="assets/images/logo-v4-5-192.webp" alt="Sceau officiel du Cercle International – Château de Miremont" width="192" height="188" class="footer-seal-img" loading="lazy">
+          </span>
+          <p class="footer-heading mt-3">Cercle International – Château de Miremont</p>
+          <p class="signature-honneur footer-sig">Charles-Antoine &amp; Nicolas</p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Les Vocations</h3>
+          <div class="rule-accent" aria-hidden="true"></div>
+          <ul class="footer-list">
+            <li><a href="#vocations">Centre d'Affaires International</a></li>
+            <li><a href="#vocations">Cérémonies &amp; Événements</a></li>
+            <li><a href="#vocations">Académie de Miremont</a></li>
+            <li><a href="#comptoir">Le Comptoir Miremont</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Le Domaine</h3>
+          <div class="rule-accent" aria-hidden="true"></div>
+          <ul class="footer-list">
+            <li><a href="#domaine">Histoire &amp; Comité</a></li>
+            <li><a href="#miremont-tv">Miremont TV</a></li>
+            <li><a href="#president">Message du Président</a></li>
+            <li><a href="#contact">Rendez-vous</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Coordonnées</h3>
+          <div class="rule-accent" aria-hidden="true"></div>
+          <ul class="footer-list">
+            <li>Château de Miremont<br>7181 Feluy · Belgique</li>
+            <li><a href="mailto:contact@chateau-miremont.be">contact@chateau-miremont.be</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Cercle International – Château de Miremont. Tous droits réservés.</p>
+        <div class="footer-legal-links">
+          <a href="#contact">Mentions légales</a>
+          <a href="#contact">Politique de confidentialité</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lang-toast" data-lang-toast role="status" aria-live="polite" hidden></div>
+  <script src="js/common.js" defer></script>
+  <script src="js/modele-2.js" defer></script>
+</body>
+</html>

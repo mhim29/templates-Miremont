@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Présentation des 4 modèles de page Index — Château de Miremont</title>
+  <meta name="description" content="Comparateur interactif de quatre propositions distinctes pour la page d'accueil du Cercle International – Château de Miremont, conformes à la Charte v2.1 et au Style Guide UI.">
+  <meta name="theme-color" content="#001F3F">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Allison&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/presentation.css">
+</head>
+<body>
+  <a href="#contenu-principal" class="skip-link">Aller au contenu principal</a>
+
+  <!-- En-tête de présentation -->
+  <header class="pres-hero">
+    <div class="container-miremont pres-hero-top">
+      <div class="pres-brand">
+        <img src="assets/images/logo-v4-5-192.webp" alt="Médaillon officiel v4.5 du Cercle International – Château de Miremont" width="192" height="188">
+        <div>
+          <span class="eyebrow">Refonte Web · Phase de sélection direction artistique</span>
+          <h1 class="mt-1">Quatre modèles distincts pour la page Index</h1>
+          <p class="pres-subtitle">
+            Chaque proposition reprend le contenu vérifié de l'ancien site et applique la Charte v2.1, le Guide de Style UI, le logo v4.5, le skill de réécriture et l'optimisation WebP/SVG. Le <strong>Modèle 4</strong> intègre les codes de vos références de clubs privés internationaux.
+          </p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Barre de bascule interactive -->
+  <div class="pres-toolbar" role="region" aria-label="Sélecteur de maquette et de taille d'écran">
+    <div class="container-miremont pres-toolbar-inner">
+      <div class="pres-btn-group" role="group" aria-label="Choisir un modèle de page Index">
+        <button type="button" class="pres-switch" data-select-model="m4" aria-pressed="true">4 · Club Privé (Inspirations)</button>
+        <button type="button" class="pres-switch" data-select-model="m1" aria-pressed="false">1 · Chronique Patrimoniale</button>
+        <button type="button" class="pres-switch" data-select-model="m2" aria-pressed="false">2 · Salon Diplomatique</button>
+        <button type="button" class="pres-switch" data-select-model="m3" aria-pressed="false">3 · Domaine &amp; Art de Vivre</button>
+      </div>
+
+      <div class="pres-btn-group" role="group" aria-label="Choisir la largeur d'écran">
+        <button type="button" class="pres-switch" data-select-viewport="desktop" aria-pressed="true">Desktop</button>
+        <button type="button" class="pres-switch" data-select-viewport="tablet" aria-pressed="false">Tablette (780px)</button>
+        <button type="button" class="pres-switch" data-select-viewport="mobile" aria-pressed="false">Mobile (390px)</button>
+        <a id="pres-open-direct" href="modele-4-club-prive.html" target="_blank" rel="noopener" class="btn-miremont btn-primary-parent">Ouvrir en plein écran ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="contenu-principal">
+    <!-- 1. APERÇU INTERACTIF EN DIRECT -->
+    <section id="apercu-interactif" class="pres-stage-section" aria-labelledby="pres-active-title">
+      <div class="container-miremont">
+        <div class="pres-stage-meta">
+          <div>
+            <h2 id="pres-active-title" class="pres-stage-title">Modèle 4 — Club Privé d'Exception (Inspirations Clubs)</h2>
+            <p id="pres-active-desc" class="pres-stage-desc">Synthèse Lansdowne Club, Royal Automobile Club &amp; Phyllis Court : menu latéral translucide persistant, titres cinétiques opposés au scroll, cadres inversibles au survol, texte vertical 90°, accordéon d'images et FAQ sobre.</p>
+          </div>
+        </div>
+
+        <div id="pres-viewport-shell" class="pres-viewport-shell is-desktop">
+          <iframe id="pres-preview-iframe" class="pres-iframe" src="modele-4-club-prive.html" title="Aperçu interactif : Modèle 4 — Club Privé d'Exception"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. SYNTHÈSE DES 4 DIRECTIONS -->
+    <section class="surface-cream section-pad" aria-labelledby="pres-compare-title">
+      <div class="container-miremont">
+        <span class="eyebrow">Analyse comparative</span>
+        <h2 id="pres-compare-title" class="mt-2">Quatre lectures différentes du même ADN de marque</h2>
+        <div class="rule-accent" aria-hidden="true"></div>
+
+        <div class="pres-cards-grid">
+          <article class="pres-card">
+            <span class="pres-card-tag">Direction 04 · Inspirations Clubs Privés</span>
+            <h3>Club Privé d'Exception</h3>
+            <p class="pres-card-summary">
+              Directement inspirée de <em>The Lansdowne Club</em>, du <em>Royal Automobile Club</em>, de <em>Phyllis Court</em> et du <em>St. James's Club</em>, transposée dans la charte Miremont.
+            </p>
+            <ul class="pres-card-list">
+              <li>Header transparent virant Bleu Nuit au scroll + menu latéral translucide persistant à sous-menus</li>
+              <li>Titre cinétique qui s'élargit et glisse en sens opposé + dézoom photo subtil au scroll</li>
+              <li>3 cartes à double cadre Bleu Nuit / Or qui intervertissent au survol + textes verticaux 90°</li>
+              <li>Accordéon horizontal d'images (Comptoir), galerie asymétrique + FAQ 2 colonnes Bleu Nuit</li>
+            </ul>
+            <div class="pres-card-actions">
+              <button type="button" class="btn-miremont btn-primary-navy" data-select-model="m4" data-scroll-stage>Tester ici</button>
+              <a href="modele-4-club-prive.html" target="_blank" rel="noopener" class="btn-miremont btn-ghost-dark">Plein écran ↗</a>
+            </div>
+          </article>
+          <article class="pres-card">
+            <span class="pres-card-tag">Direction 01</span>
+            <h3>Chronique Patrimoniale</h3>
+            <p class="pres-card-summary">
+              L'approche la plus institutionnelle et intemporelle, inspirée de l'édition patrimoniale européenne et des cercles privés historiques.
+            </p>
+            <ul class="pres-card-list">
+              <li>Hero Bleu Nuit encadré avec façade ensoleillée et cartouche du sceau v4.5</li>
+              <li>Trois vocations en triptyque vertical avec médaillons <code>.icon-gold-badge</code></li>
+              <li>Carrousel photo accessible + Miremont TV à la demande</li>
+              <li>Comptoir en grille sobre à 4 créations + lettre parchemin</li>
+            </ul>
+            <div class="pres-card-actions">
+              <button type="button" class="btn-miremont btn-primary-navy" data-select-model="m1" data-scroll-stage>Tester ici</button>
+              <a href="modele-1-patrimoine.html" target="_blank" rel="noopener" class="btn-miremont btn-ghost-dark">Plein écran ↗</a>
+            </div>
+          </article>
+
+          <article class="pres-card">
+            <span class="pres-card-tag">Direction 02</span>
+            <h3>Salon Diplomatique</h3>
+            <p class="pres-card-summary">
+              Une architecture rigoureuse pensée pour les décideurs et partenaires internationaux, combinant clarté immédiate et interaction mesurée.
+            </p>
+            <ul class="pres-card-list">
+              <li>Hero Split-Screen 50/50 avec sphère de méridiens WebGL ultra-discrète</li>
+              <li>Bandeau immédiat de 4 repères concrets (20 min, 5 ha, 3 pôles, 4 langues)</li>
+              <li>Explorateur des 3 Vocations par onglets (1 seule signature active à la fois)</li>
+              <li>Mosaïque asymétrique du Comptoir + correspondance officielle</li>
+            </ul>
+            <div class="pres-card-actions">
+              <button type="button" class="btn-miremont btn-primary-navy" data-select-model="m2" data-scroll-stage>Tester ici</button>
+              <a href="modele-2-diplomatique.html" target="_blank" rel="noopener" class="btn-miremont btn-ghost-dark">Plein écran ↗</a>
+            </div>
+          </article>
+
+          <article class="pres-card">
+            <span class="pres-card-tag">Direction 03</span>
+            <h3>Domaine &amp; Art de Vivre</h3>
+            <p class="pres-card-summary">
+              Une mise en scène plus photographique et lumineuse qui fait respirer le parc, les réceptions et le savoir-faire artisanal du domaine.
+            </p>
+            <ul class="pres-card-list">
+              <li>Hero panoramique plein cadre + en-tête translucide virant Bleu Nuit au scroll</li>
+              <li>Trois vocations en chapitres illustrés estampillés des sceaux de cire officiels</li>
+              <li>Section Miremont TV avec voile lumineux WebGL subtil</li>
+              <li>Vitrine interactive des 5 créations du Comptoir Miremont</li>
+            </ul>
+            <div class="pres-card-actions">
+              <button type="button" class="btn-miremont btn-primary-navy" data-select-model="m3" data-scroll-stage>Tester ici</button>
+              <a href="modele-3-galerie.html" target="_blank" rel="noopener" class="btn-miremont btn-ghost-dark">Plein écran ↗</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="pres-table-wrap">
+          <table class="pres-table">
+            <thead>
+              <tr>
+                <th scope="col">Critère</th>
+                <th scope="col">Modèle 1 · Patrimoine</th>
+                <th scope="col">Modèle 2 · Diplomatique</th>
+                <th scope="col">Modèle 3 · Art de Vivre</th>
+                <th scope="col">Modèle 4 · Club Privé</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>En-tête &amp; Menu</strong></td>
+                <td>Bleu Nuit fixe classique</td>
+                <td>Bleu Nuit fixe compact</td>
+                <td>Translucide puis Bleu Nuit</td>
+                <td>Translucide puis Bleu Nuit + tiroir latéral persistant (RAC)</td>
+              </tr>
+              <tr>
+                <td><strong>Hero</strong></td>
+                <td>Fond adouci + carte sceau v4.5</td>
+                <td>Split-screen 50/50 + carrousel</td>
+                <td>Panorama centré plein cadre</td>
+                <td>Plein écran dézoom au scroll + film à la demande</td>
+              </tr>
+              <tr>
+                <td><strong>Les 3 Vocations</strong></td>
+                <td>3 cartes verticales sobres</td>
+                <td>Onglets ARIA (1 signature active)</td>
+                <td>3 chapitres illustrés + sceaux</td>
+                <td>3 cadres inversibles au survol + blocs alternés à texte 90°</td>
+              </tr>
+              <tr>
+                <td><strong>Animations &amp; Effets</strong></td>
+                <td>Scroll reveal discret</td>
+                <td>Méridiens WebGL dans le Hero</td>
+                <td>Ondes WebGL + vitrine Comptoir</td>
+                <td>Titres cinétiques opposés, parallax, accordéon photo, FAQ 2 col.</td>
+              </tr>
+              <tr>
+                <td><strong>Atout principal</strong></td>
+                <td>Gravité institutionnelle</td>
+                <td>Efficacité B2B et clarté</td>
+                <td>Immersion visuelle lumineuse</td>
+                <td>Distinction des grands clubs privés londoniens</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Conformité et Note de conflits -->
+        <div class="pres-audit-grid">
+          <div class="pres-audit-box">
+            <span class="eyebrow">Checklist de conformité vérifiée</span>
+            <h3 class="mt-2">Respect strict de vos documents</h3>
+            <ul class="pres-audit-list">
+              <li><strong>Palette officielle :</strong> Bleu Nuit <code>#001F3F</code>, Crème <code>#F5F0E6</code> (&ge; 50 % des surfaces), Or UI <code>#CFA658</code>, Charbon <code>#2C2C2C</code>, Taupe <code>#6B5B4D</code> et les 3 signatures sectorielles. Zéro code d'audit obsolète.</li>
+              <li><strong>Accessibilité WCAG 2.1 :</strong> lien d'évitement, contraste AAA/AA, aucun or nu posé sur crème (pastille <code>.icon-gold-badge</code> obligatoire), menu mobile strictement masqué (<code>hidden</code> / <code>visibility: hidden</code>), carrousels pilotables au clavier avec Pause/Lecture, cibles &ge; 44 px.</li>
+              <li><strong>Typographies :</strong> Playfair Display (titres), Plus Jakarta Sans (corps/UI), Allison exclusivement pour les signatures. <em>Waterfall</em> totalement purgée.</li>
+              <li><strong>Médias &amp; Performance :</strong> images converties en WebP avec dimensions explicites (0 CLS), vidéo 54 Mo chargée uniquement au clic, photos de faible qualité écartées (<code>hero-chateau-helicoptere.jpg</code> et <code>soiree-a-miremont.jpg</code>).</li>
+              <li><strong>Externalisation :</strong> 100 % CSS et JS externalisés, zéro style inline, zéro script embarqué dans les pages HTML.</li>
+            </ul>
+          </div>
+
+          <div class="pres-audit-box pres-audit-box--alert">
+            <span class="eyebrow">Note de conflit documentée</span>
+            <h3 class="mt-2">Divergences mineures repérées &amp; arbitrages</h3>
+            <ul class="pres-audit-list">
+              <li><strong>Police Waterfall :</strong> encore mentionnée aux côtés d'<em>Allison</em> dans <code>Charte Graphique v2.1.md</code>, mais explicitement bannie dans <code>Guide de Style UI.pdf</code>. <strong>Arbitrage :</strong> <em>Allison</em> est utilisée exclusivement (conforme aux deux documents).</li>
+              <li><strong>Taille minimale du logo v4.5 :</strong> 64 px desktop / 48 px sticky dans la Charte MD vs 44 px desktop / 36 px mobile dans le Style Guide PDF. <strong>Arbitrage :</strong> 64 px desktop, 52 px sticky et 48 px mobile (respecte les seuils les plus stricts).</li>
+              <li><strong>Clearspace du logo :</strong> hauteur du « C » de Cinzel (Charte MD) vs <code>D/4</code> (Style Guide PDF). <strong>Arbitrage :</strong> marge généreuse autour du médaillon respectant les deux critères.</li>
+              <li><strong>Détail complet :</strong> consigné dans <code>NOTES-CONFLITS-ET-CHOIX.md</code>.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-miremont">
+      <div class="footer-bottom pres-footer-bottom">
+        <p>Présentation maquettes Index — Cercle International – Château de Miremont</p>
+        <p>Fichiers sources dans <code>New site/propositions-index/</code></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/presentation.js" defer></script>
+</body>
+</html>
